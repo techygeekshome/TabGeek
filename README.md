@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/TabGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/TabGeek/releases)
 [![Platform](https://img.shields.io/badge/browser-Chrome%20%7C%20Edge%20%7C%20Firefox-0078d4)](#%EF%B8%8F-download--install)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=tabgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
-[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/tabgeek/) · [License](#-license)
+[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/tabgeek/?utm_source=github&utm_medium=referral&utm_campaign=tabgeek) · [License](#-license)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 Free up memory by putting tabs you have not used for a while to sleep. Sleeping tabs stay in your tab bar with their title and icon, and load again the moment you click them.
 
-The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/tabgeek/).
+The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/tabgeek/?utm_source=github&utm_medium=referral&utm_campaign=tabgeek).
 
 ## 📸 Screenshots
 
@@ -113,13 +113,13 @@ TabGeek is free and always will be. If it saved you some time, you can [buy us a
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/TabGeek/issues) or [get in touch](https://techygeekshome.info/contact/). Pull requests are welcome.
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/TabGeek/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=tabgeek). Pull requests are welcome.
 
 ## 📄 License
 
 GPL-3.0. Free for everyone, including commercial use.
 
-TabGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info).
+TabGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=tabgeek).
 
 © 2026 TechyGeeksHome.
 
@@ -127,8 +127,8 @@ TabGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.i
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=tabgeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=tabgeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
