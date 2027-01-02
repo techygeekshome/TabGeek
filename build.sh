@@ -6,7 +6,7 @@
 #   TabGeek-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js popup.html popup.js options.html options.js style.css icons"
+FILES="links.js background.js popup.html popup.js options.html options.js style.css icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/TabGeek*.zip
