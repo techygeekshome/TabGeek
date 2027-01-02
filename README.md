@@ -107,6 +107,8 @@ The code in this repo is the Chromium version. `manifest.firefox.json` is the Fi
 
 TabGeek has no account, no analytics and sends nothing anywhere. It never loads anything from the web itself. Your settings and site list are stored on your own computer, and the "last used" times are kept in memory only until the browser closes.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 TabGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
